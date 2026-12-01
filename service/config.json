@@ -1,0 +1,51 @@
+{
+  "_comment": "加游戏只改这个文件，并在 sources.py 里补一个 fetch 函数。顺序即岛上的显示顺序。kind=bannerhistory 时用 url 里的卡池历史页。",
+  "listen": { "host": "127.0.0.1", "port": 8765 },
+  "proxy": "http://127.0.0.1:7897",
+  "cache_seconds": 1800,
+  "games": [
+    {
+      "id": "genshin",
+      "name": "原神",
+      "short": "原神",
+      "color": "#7FA8D9",
+      "accent": "#B9D3F0",
+      "enabled": true,
+      "kind": "bannerhistory",
+      "url": "https://bannerhistory.app/zh/genshin-pickup-history",
+      "id_pattern": "\\{\"id\":\"GENSHIN_"
+    },
+    {
+      "id": "starrail",
+      "name": "崩坏：星穹铁道",
+      "short": "星铁",
+      "color": "#8E7BD9",
+      "accent": "#C7BCF0",
+      "enabled": true,
+      "kind": "bannerhistory",
+      "url": "https://bannerhistory.app/zh/hsr-pickup-history",
+      "id_pattern": "\\{\"id\":\"hsr-"
+    },
+    {
+      "id": "zenless",
+      "name": "绝区零",
+      "short": "绝区零",
+      "color": "#D9A441",
+      "accent": "#F0D9A8",
+      "enabled": true,
+      "kind": "bannerhistory",
+      "url": "https://bannerhistory.app/zh/zzz-pickup-history",
+      "id_pattern": "\\{\"id\":\"ZZZ_"
+    },
+    {
+      "id": "endfield",
+      "name": "明日方舟：终末地",
+      "short": "终末地",
+      "color": "#4FA3A6",
+      "accent": "#A9D9DA",
+      "enabled": true,
+      "kind": "endfield",
+      "url": ""
+    }
+  ]
+}
